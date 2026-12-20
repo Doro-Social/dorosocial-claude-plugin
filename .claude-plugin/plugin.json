@@ -1,0 +1,16 @@
+{
+  "name": "dorosocial",
+  "displayName": "Doro Social",
+  "version": "1.0.3",
+  "license": "MIT",
+  "repository": "https://github.com/Doro-Social/dorosocial-claude-plugin",
+  "description": "Manage your social calendar, draft and schedule posts across eight platforms, and preview comment-to-DM rules for eligible Instagram and Facebook accounts.",
+  "author": {
+    "name": "Admas Technology LLC",
+    "email": "support@doro.social",
+    "url": "https://doro.social"
+  },
+  "homepage": "https://doro.social/developers/mcp",
+  "privacyPolicyUrl": "https://doro.social/privacy",
+  "keywords": ["social media", "scheduling", "publishing", "DM automation"]
+}

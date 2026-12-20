@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "dorosocial": {
+      "type": "http",
+      "url": "https://doro.social/mcp/claude",
+      "oauth": {
+        "scopes": "accounts:read analytics:read audit:read brand:read brand:update comments:draft comments:read content:create content:read content:update dm:read generation:create limits:read media:upload plans:read plans:write posts:cancel posts:create posts:publish posts:read posts:retry posts:schedule posts:update transcripts:create transcripts:read"
+      }
+    }
+  }
+}
